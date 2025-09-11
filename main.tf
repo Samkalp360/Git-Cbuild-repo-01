@@ -5,7 +5,7 @@ provider "google" {
   zone        = var.zone
 }
 
-variable "project_id" {}
+variable "project_id" {samkalp}
 variable "region" { default = "us-central1" }
 variable "zone" { default = "us-central1-a" }
 variable "vm_name" { default = "my-vm" }
