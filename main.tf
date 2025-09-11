@@ -1,5 +1,5 @@
 provider "google" {
-  credentials = file("account.json")
+  credentials = file("samkalp-60720754460f.json")
   project     = var.project_id
   region      = var.region
   zone        = var.zone
